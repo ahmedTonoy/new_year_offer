@@ -1,0 +1,310 @@
+/* Fonts */
+.merriweather{
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.inter{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* Common styles */
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.red{
+  color: rgba(255, 0, 0, 1);
+}
+
+.black{
+  color: rgba(7, 2, 17, 1);
+}
+
+.light-black{
+  color: rgba(7, 2, 17, 0.6);
+}
+
+.text-center{
+  text-align: center;
+}
+
+section{
+  margin: 120px 140px;
+}
+
+/* Header styles */
+header{
+  margin: 50px 140px 120px;
+  padding: 177px 344px;
+  text-align: center;
+  color: white;
+  border-radius: 16px;
+  background: linear-gradient(rgba(7, 2, 17, 1), rgba(7, 2, 17, 0)) center/cover no-repeat, url("../images/Banner\ Image.png") center/cover no-repeat;
+}
+
+header h3{
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+header h1{
+  font-weight: bolder;
+  font-size: 72px;
+}
+
+/* Section styles */
+.sec-1{
+  margin: 0 399px;
+}
+
+.sec-1 h1{
+  font-weight: bold;
+  font-size: 88px;
+  margin-bottom: 48px;
+  line-height: 95px;
+}
+
+.sec-1 h3{
+  font-weight:500;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.sec-1 h2{
+  font-weight: bold;
+  font-size: 48px;
+  margin-top: 0;
+  margin-bottom: 48px;
+}
+
+.sec-1 img{
+  width: 760px;
+}
+
+.sec-2{
+  padding: 126px 497px 142px 126px;
+  color: white;
+  border-radius: 16px;
+  background: url("../images/Group\ 70.png") 862px center no-repeat, linear-gradient(to right, rgba(7, 2, 17, 1), rgba(7, 2, 17, 0)) center/cover no-repeat, url("../images/Vectorrr.png") center/cover no-repeat;
+}
+
+.sec-2 h1{
+  font-weight: bolder;
+  font-size: 64px;
+  width: 642px;
+  margin-bottom: 24px;
+  line-height: 88px;
+}
+
+.sec-2 p{
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 48px;
+  line-height: 30px;
+}
+
+.sec-2 a{
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  margin-left: 32px;
+}
+
+.sec-3{
+  font-weight: 600;
+  font-size: 31px;
+  line-height: 56px;
+  padding: 100px 385px 110px 385px;
+  background: linear-gradient(rgba(255, 0, 0, 0.1), rgba(255, 0, 0, 0)) center/cover no-repeat;
+}
+
+.sec-3 button{
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #FF0000;
+  padding: 16px 32px;
+  margin-top: 48px;
+}
+
+.sec-4{
+  display: flex;
+  justify-content: center;
+}
+
+.sec-4 .div-left{
+  width: 393px;
+  margin: 104px 70px 104px 0;
+}
+
+.sec-4-img{
+  padding: 50px;
+  border-radius: 100%;
+  border: 15px solid #FF0000;
+}
+
+.sec-4 h3, .sec-5 h3, .sec-6 h3{
+  font-weight: 500;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.sec-4 h1, .sec-6 h1, .sec-7 h1{
+  font-weight: bolder;
+  font-size: 48px;
+  margin-bottom: 22px;
+}
+
+.sec-4 p, .sec-5 p, .sec-6 p, .sec-7 p{
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 32px;
+}
+
+.sec-4 .div-right{
+  width: 276px;
+  margin-top: 112px;
+  margin-left: 118px;
+}
+
+.sec-4 .div-right img{
+  margin-top: 43px;
+}
+
+.sec-5{
+  background: url("../images/Rectangle\ 2.png") bottom center no-repeat;
+}
+
+.sec-5 h1{
+  font-weight: bolder;
+  font-size: 72px;
+  margin-bottom: 28px;
+}
+
+.sec-5 .discount-banner{
+  margin-top: 64px;
+}
+
+.sec-5 .discount{
+  margin: 77px 40px 280px 152px;
+}
+
+.sec-6 .item-gallery{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.sec-6 .item{
+  max-width: 417px;
+  border-radius: 16px;
+}
+
+.sec-7{
+  padding: 80px 212px;
+  background-color: rgba(255, 0, 0, 0.05);
+  border-radius: 16px;
+}
+
+.sec-7 img{
+  margin: 0 auto 40px;
+}
+
+.sec-7 .subscribe{
+  margin: 48px auto 0;
+  display: flex;
+  justify-content: center;
+  height: 72px;
+}
+
+.sec-7 input{
+  font-size: 18px;
+  padding: 25px 30px;
+  color: rgba(7, 2, 17, 0.3);
+  background-color: white;
+  border: none;
+  border-top-left-radius: 50px;
+  border-bottom-left-radius: 50px;
+  width: 340px;
+  font-family: inherit;
+}
+
+.sec-7 button{
+  font-weight: 600px;
+  font-size: 20px;
+  padding: 24px 50px;
+  color: white;
+  background-color: #FF0000;
+  border: none;
+  border-top-right-radius: 50px;
+  border-bottom-right-radius: 50px;
+}
+
+/* Footer styles */
+footer{
+  font-weight: 500;
+  font-size: 24px;
+  color: white;
+  background-color: #070211;
+}
+.contact{
+  padding: 120px 275px 50px 140px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.social{
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 48px 0 48px 0;
+}
+
+.copyright{
+  padding: 50px 140px 120px 140px;
+  display: flex;
+  justify-content: space-between;
+}
+
+footer hr{
+  height: 1px;
+  width: 1320px;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.15);
+  margin: 0 auto;
+}
+
+.footer-icon{
+  vertical-align: middle;
+  margin-right: 8px;
+} 
+
+.centering{
+  display: flex;
+  align-items: center;
+}
+
+.centering img{
+  margin-right: 8px;
+}
+
+footer address{
+  font-family: inherit;
+  font-style: normal;
+}
+
+footer a{
+  text-decoration: none;
+  color: white;
+}
